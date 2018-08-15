@@ -14,4 +14,25 @@ Cursor query = sqLiteDatabase.rawQuery("SELECT * FROM contact", null);<br>
             int phone = query.getInt(1);<br>
             String email = query.getString(2);<br>
             Toast.makeText(this," nama:"+nama+" phone: "+phone+" email: "+email+" ",Toast.LENGTH_LONG).show();<br>
-        }<br>
+        }
+<br><br>
+
+## Create Layout table
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tablelayout">
+
+        <TableRow
+            android:id="@+id/tableRow1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="#000" />
+
+        <TableRow
+            android:id="@+id/tableRow2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:background="#000" />
+
+    </TableLayout>
