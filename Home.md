@@ -1,5 +1,6 @@
 Welcome to the android-studio wiki!
 <br>
+<br>
 create Connection sqlite 
 <br>
         SQLiteDatabase sqLiteDatabase = getBaseContext().openOrCreateDatabase("fecigindev.db",MODE_PRIVATE, null);<br>
