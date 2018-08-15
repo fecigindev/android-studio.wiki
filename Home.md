@@ -36,3 +36,34 @@ Cursor query = sqLiteDatabase.rawQuery("SELECT * FROM contact", null);<br>
             android:background="#000" />
 
     </TableLayout>
+## add Colum to table
+     int rowCount = firstNames.length;
+        Log.d("Fill Table", "rowCount = " + rowCount);
+        TableRow table = this.findViewById(R.id.tableRow1);
+        TableRow table2 = this.findViewById(R.id.tableRow2);
+        for (int i = 0; i < rowCount; i++) {
+            // create new colum with textview
+            TextView buattext = new TextView(this);
+            //set backgroundcolor white
+            buattext.setBackgroundColor(Color.BLACK);
+            //set textcolor blue
+            buattext.setTextColor(Color.BLUE);
+            buattext.setText(String.valueOf(i + 1));
+            table.addView(buattext);
+            LinearLayout.LayoutParams llp = (LinearLayout.LayoutParams) buattext.getLayoutParams();
+            llp.setMargins(0, 0, 0, 1);
+            buattext.setLayoutParams(llp);
+            buattext.setPadding(10, 10, 40, 3);
+
+            // first name
+            TextView firstN = new TextView(this);
+            firstN.setBackgroundColor(Color.WHITE);
+            firstN.setTextColor(Color.BLUE);
+            firstN.setText(firstNames[i]);
+            table2.addView(firstN);
+            llp = (LinearLayout.LayoutParams) firstN.getLayoutParams();
+            llp.setMargins(0, 0, 0, 1);
+            firstN.setLayoutParams(llp);
+            firstN.setPadding(10, 10, 20, 3);
+        }
+    }
